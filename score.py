@@ -5,7 +5,7 @@ PTS_PHOTO=50; PHOTO_CAP_PER_WEEK=2
 OWNER={'malkakpg'}
 START=dt.datetime(2026,12,3)
 def week_start(d):
-    d=d.date(); return d=d.date(); return d-dt.timedelta(days=(d.weekday()-3)%7))
+d=d.date(); return d-dt.timedelta(days=(d.weekday()-3)%7)
 def score(comments, now, photos=()):
     ws=week_start(now); tot={}
     for c in comments:
