@@ -18,3 +18,21 @@ h1{font-family:'Noto Serif',serif;font-size:40px;text-align:center;margin:14px 0
 <div id=me></div><div id=list></div>
 <a class=cta href="https://instagram.com/malkakpg">Follow @malkakpg to join the board</a>
 <div class=note id=note></div><div class=note id=prizes></div>
+
+  <script>
+let D={week:[],all:[]};let scope='week';
+const $=id=>document.getElementById(id);
+function row(r,hit){return `<div class="row${hit?' hit':''}"><div class=rk>${r.rank}</div><div class=av>${r.username[0].toUpperCase()}</div><div class=nm>@${r.username}<small>${r.comments} comment${r.comments==1?'':'s'}${r.tags?' · '+r.tags+' with a tagged friend':''}${r.photos?' · '+r.photos+' photo'+(r.photos==1?'':'s'):''}</small></div><div class=pt>${r.points}</div></div>`}
+function render(){const rows=D[scope],q=$('q').value.trim().replace(/^@/,'').toLowerCase();let m='';
+ if(q){const f=rows.find(r=>r.username==q);
+  if(f){const t5=rows[Math.min(4,rows.length-1)].points,need=Math.max(0,t5-f.points+1),pct=Math.min(100,Math.round(f.points/Math.max(t5,1)*100));
+   m=`<div class=me><div class=l>YOUR RANK · @${f.username}</div><div class=big><div class=rank>#${f.rank}</div><div class=p>${f.points} pts</div></div><div class=bar><div style="width:${f.rank<=5?100:pct}%"></div></div><div class=s>${f.rank<=5?"You're in the Top 5 🎉":need+' pts to reach the Top 5'} · ${f.rank} of ${rows.length}</div></div>`}
+  else m=`<div class=empty>No @${q} yet ${scope=='week'?'this week':''}. Comment on a Malka post to get on the board.</div>`}
+ $('me').innerHTML=m;
+ $('list').innerHTML=!rows.length?'<div class=empty>The board starts Dec 3. Comment on a Malka post to be first on it.</div>':rows.slice(0,q?rows.length:10).filter(r=>!q||r.username.includes(q)).map(r=>row(r,q&&r.username==q)).join('');
+ $('tw').className=scope=='week'?'on':'';$('ta').className=scope=='all'?'on':'';
+ $('note').textContent='Comment +10 · Comment with a tagged friend +15 (max 3 per post) · Photo of a dish or the shop tagging @malkakpg +50 (max 2 per week) · Updated hourly · Counting starts Dec 3';$('prizes').innerHTML='1st: Breakfast for 2 · 2nd: Bourekas feast for 2 · 3rd: Any juice or shake<br>Come with a friend, partner or family';}
+$('tw').onclick=()=>{scope='week';render()};$('ta').onclick=()=>{scope='all';render()};$('q').oninput=render;
+const p=new URLSearchParams(location.search);if(p.get('q'))$('q').value=p.get('q');if(p.get('s')=='all')scope='all';render();
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{});
+</script></body></html>
