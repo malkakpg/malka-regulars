@@ -25,7 +25,7 @@
    "rank": 3
   },
   {
-   "username": "linagivoni__",
+   "username": "dein_insta_buddy",
    "comments": 1,
    "tags": 1,
    "photos": 0,
@@ -33,12 +33,20 @@
    "rank": 4
   },
   {
+   "username": "linagivoni__",
+   "comments": 1,
+   "tags": 1,
+   "photos": 0,
+   "points": 25,
+   "rank": 5
+  },
+  {
    "username": "authentic_media_productions",
    "comments": 2,
    "tags": 0,
    "photos": 0,
    "points": 20,
-   "rank": 5
+   "rank": 6
   }
  ],
  "week": [
@@ -67,7 +75,7 @@
    "rank": 3
   },
   {
-   "username": "linagivoni__",
+   "username": "dein_insta_buddy",
    "comments": 1,
    "tags": 1,
    "photos": 0,
@@ -75,14 +83,22 @@
    "rank": 4
   },
   {
+   "username": "linagivoni__",
+   "comments": 1,
+   "tags": 1,
+   "photos": 0,
+   "points": 25,
+   "rank": 5
+  },
+  {
    "username": "authentic_media_productions",
    "comments": 2,
    "tags": 0,
    "photos": 0,
    "points": 20,
-   "rank": 5
+   "rank": 6
   }
  ],
- "updated": "2026-12-03T17:30",
+ "updated": "2026-12-03T17:55",
  "week_start": "2026-12-03"
 }
