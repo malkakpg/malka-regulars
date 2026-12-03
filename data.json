@@ -31,6 +31,14 @@
    "photos": 0,
    "points": 25,
    "rank": 4
+  },
+  {
+   "username": "authentic_media_productions",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "points": 10,
+   "rank": 5
   }
  ],
  "week": [
@@ -65,8 +73,16 @@
    "photos": 0,
    "points": 25,
    "rank": 4
+  },
+  {
+   "username": "authentic_media_productions",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "points": 10,
+   "rank": 5
   }
  ],
- "updated": "2026-12-03T15:40",
+ "updated": "2026-12-03T16:45",
  "week_start": "2026-12-03"
 }
