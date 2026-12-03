@@ -19,5 +19,6 @@ jobs:
       - run: |
           git config user.name "malka-regulars-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data.json
-          git diff --cached --quiet || (git commit -m "Update leaderboard" && git push)
+          git diff -U0 data.json | grep -E "^[+-] " | grep -v "\"updated\"" | grep -q . && git add data.json && git commit -m "Update leaderboard" && git push || true
+          
+          
