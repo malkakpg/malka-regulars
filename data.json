@@ -2,23 +2,39 @@
  "all": [
   {
    "username": "janpen_kha",
-   "comments": 4,
-   "tags": 1,
+   "comments": 5,
+   "tags": 2,
    "photos": 0,
-   "points": 55,
+   "points": 80,
    "rank": 1
+  },
+  {
+   "username": "elinhochstadtkatanov",
+   "comments": 2,
+   "tags": 2,
+   "photos": 0,
+   "points": 50,
+   "rank": 2
   }
  ],
  "week": [
   {
    "username": "janpen_kha",
-   "comments": 4,
-   "tags": 1,
+   "comments": 5,
+   "tags": 2,
    "photos": 0,
-   "points": 55,
+   "points": 80,
    "rank": 1
+  },
+  {
+   "username": "elinhochstadtkatanov",
+   "comments": 2,
+   "tags": 2,
+   "photos": 0,
+   "points": 50,
+   "rank": 2
   }
  ],
- "updated": "2026-12-03T13:07",
+ "updated": "2026-12-03T14:31",
  "week_start": "2026-12-03"
 }
