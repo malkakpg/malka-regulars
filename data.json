@@ -2,10 +2,10 @@
  "all": [
   {
    "username": "janpen_kha",
-   "comments": 5,
-   "tags": 2,
+   "comments": 6,
+   "tags": 3,
    "photos": 0,
-   "points": 80,
+   "points": 105,
    "rank": 1
   },
   {
@@ -52,10 +52,10 @@
  "week": [
   {
    "username": "janpen_kha",
-   "comments": 5,
-   "tags": 2,
+   "comments": 6,
+   "tags": 3,
    "photos": 0,
-   "points": 80,
+   "points": 105,
    "rank": 1
   },
   {
@@ -99,6 +99,6 @@
    "rank": 6
   }
  ],
- "updated": "2026-12-03T17:55",
+ "updated": "2026-12-03T18:00",
  "week_start": "2026-12-03"
 }
