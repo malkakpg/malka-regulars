@@ -9,12 +9,20 @@
    "rank": 1
   },
   {
+   "username": "authentic_media_productions",
+   "comments": 2,
+   "tags": 0,
+   "photos": 1,
+   "points": 70,
+   "rank": 2
+  },
+  {
    "username": "elinhochstadtkatanov",
    "comments": 2,
    "tags": 2,
    "photos": 0,
    "points": 50,
-   "rank": 2
+   "rank": 3
   },
   {
    "username": "cigalef",
@@ -22,7 +30,7 @@
    "tags": 1,
    "photos": 0,
    "points": 25,
-   "rank": 3
+   "rank": 4
   },
   {
    "username": "dein_insta_buddy",
@@ -30,7 +38,7 @@
    "tags": 1,
    "photos": 0,
    "points": 25,
-   "rank": 4
+   "rank": 5
   },
   {
    "username": "linagivoni__",
@@ -38,14 +46,6 @@
    "tags": 1,
    "photos": 0,
    "points": 25,
-   "rank": 5
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 2,
-   "tags": 0,
-   "photos": 0,
-   "points": 20,
    "rank": 6
   }
  ],
@@ -59,12 +59,20 @@
    "rank": 1
   },
   {
+   "username": "authentic_media_productions",
+   "comments": 2,
+   "tags": 0,
+   "photos": 1,
+   "points": 70,
+   "rank": 2
+  },
+  {
    "username": "elinhochstadtkatanov",
    "comments": 2,
    "tags": 2,
    "photos": 0,
    "points": 50,
-   "rank": 2
+   "rank": 3
   },
   {
    "username": "cigalef",
@@ -72,7 +80,7 @@
    "tags": 1,
    "photos": 0,
    "points": 25,
-   "rank": 3
+   "rank": 4
   },
   {
    "username": "dein_insta_buddy",
@@ -80,7 +88,7 @@
    "tags": 1,
    "photos": 0,
    "points": 25,
-   "rank": 4
+   "rank": 5
   },
   {
    "username": "linagivoni__",
@@ -88,17 +96,9 @@
    "tags": 1,
    "photos": 0,
    "points": 25,
-   "rank": 5
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 2,
-   "tags": 0,
-   "photos": 0,
-   "points": 20,
    "rank": 6
   }
  ],
- "updated": "2026-12-03T18:00",
+ "updated": "2026-12-03T18:30",
  "week_start": "2026-12-03"
 }
