@@ -28,7 +28,7 @@
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 50,
    "rank": 3,
    "prev": 3
@@ -39,7 +39,7 @@
    "tags": 1,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 25,
    "rank": 4,
    "prev": 4
@@ -50,7 +50,7 @@
    "tags": 1,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 25,
    "rank": 5,
    "prev": 5
@@ -61,7 +61,7 @@
    "tags": 1,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 25,
    "rank": 6,
    "prev": 6
@@ -75,7 +75,7 @@
    "run": 1,
    "points": 25,
    "rank": 7,
-   "prev": 0
+   "prev": 7
   }
  ],
  "week": [
@@ -107,7 +107,7 @@
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 50,
    "rank": 3,
    "prev": 3
@@ -118,7 +118,7 @@
    "tags": 1,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 25,
    "rank": 4,
    "prev": 4
@@ -129,7 +129,7 @@
    "tags": 1,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 25,
    "rank": 5,
    "prev": 5
@@ -140,7 +140,7 @@
    "tags": 1,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 25,
    "rank": 6,
    "prev": 6
@@ -154,41 +154,10 @@
    "run": 1,
    "points": 25,
    "rank": 7,
-   "prev": 0
+   "prev": 7
   }
  ],
- "today": [
-  {
-   "username": "janpen_kha",
-   "comments": 2,
-   "tags": 1,
-   "photos": 1,
-   "streaks": 0,
-   "run": 2,
-   "points": 85,
-   "rank": 1
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 1,
-   "tags": 0,
-   "photos": 1,
-   "streaks": 0,
-   "run": 2,
-   "points": 60,
-   "rank": 2
-  },
-  {
-   "username": "shani_vac",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 25,
-   "rank": 3
-  }
- ],
- "updated": "2026-12-04T13:45",
+ "today": [],
+ "updated": "2026-12-05T00:00",
  "week_start": "2026-12-03"
 }
