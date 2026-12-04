@@ -24,12 +24,12 @@
   },
   {
    "username": "elinhochstadtkatanov",
-   "comments": 2,
+   "comments": 3,
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 0,
-   "points": 50,
+   "run": 1,
+   "points": 60,
    "rank": 3,
    "prev": 3
   },
@@ -103,12 +103,12 @@
   },
   {
    "username": "elinhochstadtkatanov",
-   "comments": 2,
+   "comments": 3,
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 0,
-   "points": 50,
+   "run": 1,
+   "points": 60,
    "rank": 3,
    "prev": 3
   },
@@ -157,7 +157,18 @@
    "prev": 7
   }
  ],
- "today": [],
- "updated": "2026-12-05T00:00",
+ "today": [
+  {
+   "username": "elinhochstadtkatanov",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 10,
+   "rank": 1
+  }
+ ],
+ "updated": "2026-12-05T06:45",
  "week_start": "2026-12-03"
 }
