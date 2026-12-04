@@ -1,6 +1,17 @@
 {
  "all": [
   {
+   "username": "authentic_media_productions",
+   "comments": 3,
+   "tags": 0,
+   "photos": 2,
+   "streaks": 0,
+   "run": 2,
+   "points": 130,
+   "rank": 1,
+   "prev": 2
+  },
+  {
    "username": "janpen_kha",
    "comments": 6,
    "tags": 3,
@@ -8,19 +19,8 @@
    "streaks": 0,
    "run": 1,
    "points": 105,
-   "rank": 1,
-   "prev": 1
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 3,
-   "tags": 0,
-   "photos": 1,
-   "streaks": 0,
-   "run": 2,
-   "points": 80,
    "rank": 2,
-   "prev": 2
+   "prev": 1
   },
   {
    "username": "elinhochstadtkatanov",
@@ -69,6 +69,17 @@
  ],
  "week": [
   {
+   "username": "authentic_media_productions",
+   "comments": 3,
+   "tags": 0,
+   "photos": 2,
+   "streaks": 0,
+   "run": 2,
+   "points": 130,
+   "rank": 1,
+   "prev": 2
+  },
+  {
    "username": "janpen_kha",
    "comments": 6,
    "tags": 3,
@@ -76,19 +87,8 @@
    "streaks": 0,
    "run": 1,
    "points": 105,
-   "rank": 1,
-   "prev": 1
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 3,
-   "tags": 0,
-   "photos": 1,
-   "streaks": 0,
-   "run": 2,
-   "points": 80,
    "rank": 2,
-   "prev": 2
+   "prev": 1
   },
   {
    "username": "elinhochstadtkatanov",
@@ -140,13 +140,13 @@
    "username": "authentic_media_productions",
    "comments": 1,
    "tags": 0,
-   "photos": 0,
+   "photos": 1,
    "streaks": 0,
    "run": 2,
-   "points": 10,
+   "points": 60,
    "rank": 1
   }
  ],
- "updated": "2026-12-04T12:25",
+ "updated": "2026-12-04T12:35",
  "week_start": "2026-12-03"
 }
