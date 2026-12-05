@@ -2,12 +2,12 @@
  "all": [
   {
    "username": "janpen_kha",
-   "comments": 9,
+   "comments": 10,
    "tags": 5,
    "photos": 1,
    "streaks": 1,
    "run": 3,
-   "points": 235,
+   "points": 245,
    "rank": 1,
    "prev": 1
   },
@@ -81,12 +81,12 @@
  "week": [
   {
    "username": "janpen_kha",
-   "comments": 9,
+   "comments": 10,
    "tags": 5,
    "photos": 1,
    "streaks": 1,
    "run": 3,
-   "points": 235,
+   "points": 245,
    "rank": 1,
    "prev": 1
   },
@@ -160,12 +160,12 @@
  "today": [
   {
    "username": "janpen_kha",
-   "comments": 1,
+   "comments": 2,
    "tags": 1,
    "photos": 0,
    "streaks": 0,
    "run": 3,
-   "points": 25,
+   "points": 35,
    "rank": 1
   },
   {
@@ -179,6 +179,6 @@
    "rank": 2
   }
  ],
- "updated": "2026-12-05T17:35",
+ "updated": "2026-12-05T17:45",
  "week_start": "2026-12-03"
 }
