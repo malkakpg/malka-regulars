@@ -6,7 +6,7 @@
    "tags": 5,
    "photos": 2,
    "streaks": 1,
-   "run": 3,
+   "run": 0,
    "points": 295,
    "rank": 1,
    "prev": 1
@@ -28,7 +28,7 @@
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 60,
    "rank": 3,
    "prev": 3
@@ -85,7 +85,7 @@
    "tags": 5,
    "photos": 2,
    "streaks": 1,
-   "run": 3,
+   "run": 0,
    "points": 295,
    "rank": 1,
    "prev": 1
@@ -107,7 +107,7 @@
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 60,
    "rank": 3,
    "prev": 3
@@ -158,6 +158,6 @@
   }
  ],
  "today": [],
- "updated": "2026-12-06T00:00",
+ "updated": "2026-12-07T00:00",
  "week_start": "2026-12-03"
 }
