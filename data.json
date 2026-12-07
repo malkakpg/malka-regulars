@@ -34,6 +34,17 @@
    "prev": 3
   },
   {
+   "username": "dein_insta_buddy",
+   "comments": 2,
+   "tags": 2,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 50,
+   "rank": 4,
+   "prev": 5
+  },
+  {
    "username": "cigalef",
    "comments": 1,
    "tags": 1,
@@ -41,19 +52,8 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 4,
-   "prev": 4
-  },
-  {
-   "username": "dein_insta_buddy",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 25,
    "rank": 5,
-   "prev": 5
+   "prev": 4
   },
   {
    "username": "linagivoni__",
@@ -113,6 +113,17 @@
    "prev": 3
   },
   {
+   "username": "dein_insta_buddy",
+   "comments": 2,
+   "tags": 2,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 50,
+   "rank": 4,
+   "prev": 5
+  },
+  {
    "username": "cigalef",
    "comments": 1,
    "tags": 1,
@@ -120,19 +131,8 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 4,
-   "prev": 4
-  },
-  {
-   "username": "dein_insta_buddy",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 25,
    "rank": 5,
-   "prev": 5
+   "prev": 4
   },
   {
    "username": "linagivoni__",
@@ -167,8 +167,18 @@
    "run": 1,
    "points": 45,
    "rank": 1
+  },
+  {
+   "username": "dein_insta_buddy",
+   "comments": 1,
+   "tags": 1,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 25,
+   "rank": 2
   }
  ],
- "updated": "2026-12-07T11:40",
+ "updated": "2026-12-07T13:00",
  "week_start": "2026-12-03"
 }
