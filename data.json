@@ -28,7 +28,7 @@
    "tags": 3,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 105,
    "rank": 3,
    "prev": 3
@@ -39,7 +39,7 @@
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 50,
    "rank": 4,
    "prev": 4
@@ -107,7 +107,7 @@
    "tags": 3,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 105,
    "rank": 3,
    "prev": 3
@@ -118,7 +118,7 @@
    "tags": 2,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 50,
    "rank": 4,
    "prev": 4
@@ -157,18 +157,7 @@
    "prev": 7
   }
  ],
- "today": [
-  {
-   "username": "janpen_kha",
-   "comments": 2,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 35,
-   "rank": 1
-  }
- ],
- "updated": "2026-12-08T15:30",
+ "today": [],
+ "updated": "2026-12-09T00:00",
  "week_start": "2026-12-03"
 }
