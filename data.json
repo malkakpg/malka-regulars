@@ -12,6 +12,17 @@
    "prev": 1
   },
   {
+   "username": "elinhochstadtkatanov",
+   "comments": 8,
+   "tags": 4,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 140,
+   "rank": 2,
+   "prev": 3
+  },
+  {
    "username": "authentic_media_productions",
    "comments": 3,
    "tags": 0,
@@ -19,19 +30,8 @@
    "streaks": 0,
    "run": 0,
    "points": 130,
-   "rank": 2,
-   "prev": 2
-  },
-  {
-   "username": "elinhochstadtkatanov",
-   "comments": 6,
-   "tags": 3,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 105,
    "rank": 3,
-   "prev": 3
+   "prev": 2
   },
   {
    "username": "dein_insta_buddy",
@@ -102,6 +102,17 @@
    "prev": 1
   },
   {
+   "username": "elinhochstadtkatanov",
+   "comments": 8,
+   "tags": 4,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 140,
+   "rank": 2,
+   "prev": 3
+  },
+  {
    "username": "authentic_media_productions",
    "comments": 3,
    "tags": 0,
@@ -109,19 +120,8 @@
    "streaks": 0,
    "run": 0,
    "points": 130,
-   "rank": 2,
-   "prev": 2
-  },
-  {
-   "username": "elinhochstadtkatanov",
-   "comments": 6,
-   "tags": 3,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 105,
    "rank": 3,
-   "prev": 3
+   "prev": 2
   },
   {
    "username": "dein_insta_buddy",
@@ -181,6 +181,16 @@
  ],
  "today": [
   {
+   "username": "elinhochstadtkatanov",
+   "comments": 2,
+   "tags": 1,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 35,
+   "rank": 1
+  },
+  {
    "username": "khai_zarr",
    "comments": 1,
    "tags": 1,
@@ -188,7 +198,7 @@
    "streaks": 0,
    "run": 1,
    "points": 25,
-   "rank": 1
+   "rank": 2
   },
   {
    "username": "janpen_kha",
@@ -198,9 +208,9 @@
    "streaks": 0,
    "run": 2,
    "points": 10,
-   "rank": 2
+   "rank": 3
   }
  ],
- "updated": "2026-12-09T10:40",
+ "updated": "2026-12-09T12:50",
  "week_start": "2026-12-03"
 }
