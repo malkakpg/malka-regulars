@@ -56,6 +56,17 @@
    "prev": 5
   },
   {
+   "username": "khai_zarr",
+   "comments": 1,
+   "tags": 1,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 25,
+   "rank": 6,
+   "prev": 0
+  },
+  {
    "username": "linagivoni__",
    "comments": 1,
    "tags": 1,
@@ -63,7 +74,7 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 6,
+   "rank": 7,
    "prev": 6
   },
   {
@@ -74,7 +85,7 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 7,
+   "rank": 8,
    "prev": 7
   }
  ],
@@ -135,6 +146,17 @@
    "prev": 5
   },
   {
+   "username": "khai_zarr",
+   "comments": 1,
+   "tags": 1,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 25,
+   "rank": 6,
+   "prev": 0
+  },
+  {
    "username": "linagivoni__",
    "comments": 1,
    "tags": 1,
@@ -142,7 +164,7 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 6,
+   "rank": 7,
    "prev": 6
   },
   {
@@ -153,11 +175,21 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 7,
+   "rank": 8,
    "prev": 7
   }
  ],
  "today": [
+  {
+   "username": "khai_zarr",
+   "comments": 1,
+   "tags": 1,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 25,
+   "rank": 1
+  },
   {
    "username": "janpen_kha",
    "comments": 1,
@@ -166,9 +198,9 @@
    "streaks": 0,
    "run": 2,
    "points": 10,
-   "rank": 1
+   "rank": 2
   }
  ],
- "updated": "2026-12-09T10:30",
+ "updated": "2026-12-09T10:40",
  "week_start": "2026-12-03"
 }
