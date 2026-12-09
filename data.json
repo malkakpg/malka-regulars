@@ -20,7 +20,7 @@
    "run": 1,
    "points": 140,
    "rank": 2,
-   "prev": 3
+   "prev": 2
   },
   {
    "username": "authentic_media_productions",
@@ -31,7 +31,7 @@
    "run": 0,
    "points": 130,
    "rank": 3,
-   "prev": 2
+   "prev": 3
   },
   {
    "username": "dein_insta_buddy",
@@ -64,7 +64,7 @@
    "run": 1,
    "points": 25,
    "rank": 6,
-   "prev": 0
+   "prev": 6
   },
   {
    "username": "linagivoni__",
@@ -75,7 +75,7 @@
    "run": 0,
    "points": 25,
    "rank": 7,
-   "prev": 6
+   "prev": 7
   },
   {
    "username": "shani_vac",
@@ -86,131 +86,11 @@
    "run": 0,
    "points": 25,
    "rank": 8,
-   "prev": 7
+   "prev": 8
   }
  ],
- "week": [
-  {
-   "username": "janpen_kha",
-   "comments": 14,
-   "tags": 6,
-   "photos": 2,
-   "streaks": 1,
-   "run": 2,
-   "points": 350,
-   "rank": 1,
-   "prev": 1
-  },
-  {
-   "username": "elinhochstadtkatanov",
-   "comments": 8,
-   "tags": 4,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 140,
-   "rank": 2,
-   "prev": 3
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 3,
-   "tags": 0,
-   "photos": 2,
-   "streaks": 0,
-   "run": 0,
-   "points": 130,
-   "rank": 3,
-   "prev": 2
-  },
-  {
-   "username": "dein_insta_buddy",
-   "comments": 2,
-   "tags": 2,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 50,
-   "rank": 4,
-   "prev": 4
-  },
-  {
-   "username": "cigalef",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 25,
-   "rank": 5,
-   "prev": 5
-  },
-  {
-   "username": "khai_zarr",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 25,
-   "rank": 6,
-   "prev": 0
-  },
-  {
-   "username": "linagivoni__",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 25,
-   "rank": 7,
-   "prev": 6
-  },
-  {
-   "username": "shani_vac",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 25,
-   "rank": 8,
-   "prev": 7
-  }
- ],
- "today": [
-  {
-   "username": "elinhochstadtkatanov",
-   "comments": 2,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 35,
-   "rank": 1
-  },
-  {
-   "username": "khai_zarr",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 25,
-   "rank": 2
-  },
-  {
-   "username": "janpen_kha",
-   "comments": 2,
-   "tags": 0,
-   "photos": 0,
-   "streaks": 0,
-   "run": 2,
-   "points": 20,
-   "rank": 3
-  }
- ],
- "updated": "2026-12-09T15:20",
- "week_start": "2026-12-03"
+ "week": [],
+ "today": [],
+ "updated": "2026-12-10T00:00",
+ "week_start": "2026-12-10"
 }
