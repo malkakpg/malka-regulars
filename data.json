@@ -87,9 +87,31 @@
    "points": 25,
    "rank": 8,
    "prev": 8
+  },
+  {
+   "username": "blackamba7",
+   "comments": 2,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 20,
+   "rank": 9,
+   "prev": 0
   }
  ],
  "week": [
+  {
+   "username": "blackamba7",
+   "comments": 2,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 20,
+   "rank": 1,
+   "prev": null
+  },
   {
    "username": "authentic_media_productions",
    "comments": 1,
@@ -98,12 +120,22 @@
    "streaks": 0,
    "run": 1,
    "points": 10,
-   "rank": 1,
+   "rank": 2,
    "prev": null
   }
  ],
  "today": [
   {
+   "username": "blackamba7",
+   "comments": 2,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 20,
+   "rank": 1
+  },
+  {
    "username": "authentic_media_productions",
    "comments": 1,
    "tags": 0,
@@ -111,9 +143,9 @@
    "streaks": 0,
    "run": 1,
    "points": 10,
-   "rank": 1
+   "rank": 2
   }
  ],
- "updated": "2026-12-10T11:40",
+ "updated": "2026-12-10T11:45",
  "week_start": "2026-12-10"
 }
