@@ -61,7 +61,7 @@
    "tags": 1,
    "photos": 0,
    "streaks": 0,
-   "run": 1,
+   "run": 0,
    "points": 25,
    "rank": 6,
    "prev": 6
@@ -97,7 +97,7 @@
    "run": 1,
    "points": 20,
    "rank": 9,
-   "prev": 0
+   "prev": 9
   }
  ],
  "week": [
@@ -110,7 +110,7 @@
    "run": 3,
    "points": 30,
    "rank": 1,
-   "prev": null
+   "prev": 1
   },
   {
    "username": "blackamba7",
@@ -121,7 +121,7 @@
    "run": 1,
    "points": 20,
    "rank": 2,
-   "prev": null
+   "prev": 2
   },
   {
    "username": "authentic_media_productions",
@@ -132,7 +132,7 @@
    "run": 1,
    "points": 10,
    "rank": 3,
-   "prev": null
+   "prev": 3
   },
   {
    "username": "elinhochstadtkatanov",
@@ -143,51 +143,10 @@
    "run": 2,
    "points": 10,
    "rank": 4,
-   "prev": null
+   "prev": 4
   }
  ],
- "today": [
-  {
-   "username": "blackamba7",
-   "comments": 2,
-   "tags": 0,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 20,
-   "rank": 1
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 1,
-   "tags": 0,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 10,
-   "rank": 2
-  },
-  {
-   "username": "elinhochstadtkatanov",
-   "comments": 1,
-   "tags": 0,
-   "photos": 0,
-   "streaks": 0,
-   "run": 2,
-   "points": 10,
-   "rank": 3
-  },
-  {
-   "username": "janpen_kha",
-   "comments": 1,
-   "tags": 0,
-   "photos": 0,
-   "streaks": 0,
-   "run": 3,
-   "points": 10,
-   "rank": 4
-  }
- ],
- "updated": "2026-12-10T15:00",
+ "today": [],
+ "updated": "2026-12-11T00:00",
  "week_start": "2026-12-10"
 }
