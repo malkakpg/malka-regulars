@@ -12,6 +12,17 @@
    "prev": 1
   },
   {
+   "username": "elinhochstadtkatanov",
+   "comments": 9,
+   "tags": 4,
+   "photos": 0,
+   "streaks": 0,
+   "run": 2,
+   "points": 150,
+   "rank": 2,
+   "prev": 2
+  },
+  {
    "username": "authentic_media_productions",
    "comments": 4,
    "tags": 0,
@@ -19,19 +30,8 @@
    "streaks": 0,
    "run": 1,
    "points": 140,
-   "rank": 2,
-   "prev": 3
-  },
-  {
-   "username": "elinhochstadtkatanov",
-   "comments": 8,
-   "tags": 4,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 140,
    "rank": 3,
-   "prev": 2
+   "prev": 3
   },
   {
    "username": "dein_insta_buddy",
@@ -122,6 +122,17 @@
    "points": 10,
    "rank": 2,
    "prev": null
+  },
+  {
+   "username": "elinhochstadtkatanov",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 2,
+   "points": 10,
+   "rank": 3,
+   "prev": null
   }
  ],
  "today": [
@@ -144,8 +155,18 @@
    "run": 1,
    "points": 10,
    "rank": 2
+  },
+  {
+   "username": "elinhochstadtkatanov",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 2,
+   "points": 10,
+   "rank": 3
   }
  ],
- "updated": "2026-12-10T11:45",
+ "updated": "2026-12-10T11:50",
  "week_start": "2026-12-10"
 }
