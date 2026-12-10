@@ -2,12 +2,12 @@
  "all": [
   {
    "username": "janpen_kha",
-   "comments": 14,
+   "comments": 15,
    "tags": 6,
    "photos": 2,
-   "streaks": 1,
-   "run": 2,
-   "points": 350,
+   "streaks": 2,
+   "run": 3,
+   "points": 380,
    "rank": 1,
    "prev": 1
   },
@@ -102,6 +102,17 @@
  ],
  "week": [
   {
+   "username": "janpen_kha",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 1,
+   "run": 3,
+   "points": 30,
+   "rank": 1,
+   "prev": null
+  },
+  {
    "username": "blackamba7",
    "comments": 2,
    "tags": 0,
@@ -109,7 +120,7 @@
    "streaks": 0,
    "run": 1,
    "points": 20,
-   "rank": 1,
+   "rank": 2,
    "prev": null
   },
   {
@@ -120,7 +131,7 @@
    "streaks": 0,
    "run": 1,
    "points": 10,
-   "rank": 2,
+   "rank": 3,
    "prev": null
   },
   {
@@ -131,7 +142,7 @@
    "streaks": 0,
    "run": 2,
    "points": 10,
-   "rank": 3,
+   "rank": 4,
    "prev": null
   }
  ],
@@ -165,8 +176,18 @@
    "run": 2,
    "points": 10,
    "rank": 3
+  },
+  {
+   "username": "janpen_kha",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 3,
+   "points": 10,
+   "rank": 4
   }
  ],
- "updated": "2026-12-10T11:50",
+ "updated": "2026-12-10T15:00",
  "week_start": "2026-12-10"
 }
