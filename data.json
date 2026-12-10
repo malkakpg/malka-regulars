@@ -12,6 +12,17 @@
    "prev": 1
   },
   {
+   "username": "authentic_media_productions",
+   "comments": 4,
+   "tags": 0,
+   "photos": 2,
+   "streaks": 0,
+   "run": 1,
+   "points": 140,
+   "rank": 2,
+   "prev": 3
+  },
+  {
    "username": "elinhochstadtkatanov",
    "comments": 8,
    "tags": 4,
@@ -19,19 +30,8 @@
    "streaks": 0,
    "run": 1,
    "points": 140,
-   "rank": 2,
-   "prev": 2
-  },
-  {
-   "username": "authentic_media_productions",
-   "comments": 3,
-   "tags": 0,
-   "photos": 2,
-   "streaks": 0,
-   "run": 0,
-   "points": 130,
    "rank": 3,
-   "prev": 3
+   "prev": 2
   },
   {
    "username": "dein_insta_buddy",
@@ -89,8 +89,31 @@
    "prev": 8
   }
  ],
- "week": [],
- "today": [],
- "updated": "2026-12-10T00:00",
+ "week": [
+  {
+   "username": "authentic_media_productions",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 10,
+   "rank": 1,
+   "prev": null
+  }
+ ],
+ "today": [
+  {
+   "username": "authentic_media_productions",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "points": 10,
+   "rank": 1
+  }
+ ],
+ "updated": "2026-12-10T11:40",
  "week_start": "2026-12-10"
 }
