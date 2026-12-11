@@ -7,6 +7,7 @@
    "photos": 2,
    "streaks": 2,
    "run": 3,
+   "reached": "2026-12-10T14:57",
    "points": 380,
    "rank": 1,
    "prev": 1
@@ -18,6 +19,7 @@
    "photos": 0,
    "streaks": 0,
    "run": 2,
+   "reached": "2026-12-10T11:49",
    "points": 150,
    "rank": 2,
    "prev": 2
@@ -29,6 +31,7 @@
    "photos": 2,
    "streaks": 0,
    "run": 1,
+   "reached": "2026-12-10T11:36",
    "points": 140,
    "rank": 3,
    "prev": 3
@@ -40,6 +43,7 @@
    "photos": 0,
    "streaks": 0,
    "run": 0,
+   "reached": "2026-12-07T12:55",
    "points": 50,
    "rank": 4,
    "prev": 4
@@ -51,6 +55,7 @@
    "photos": 0,
    "streaks": 0,
    "run": 2,
+   "reached": "2026-12-11T11:21",
    "points": 30,
    "rank": 5,
    "prev": 9
@@ -62,20 +67,10 @@
    "photos": 0,
    "streaks": 0,
    "run": 0,
+   "reached": "2026-12-03T15:20",
    "points": 25,
    "rank": 6,
    "prev": 5
-  },
-  {
-   "username": "khai_zarr",
-   "comments": 1,
-   "tags": 1,
-   "photos": 0,
-   "streaks": 0,
-   "run": 0,
-   "points": 25,
-   "rank": 7,
-   "prev": 6
   },
   {
    "username": "linagivoni__",
@@ -84,9 +79,10 @@
    "photos": 0,
    "streaks": 0,
    "run": 0,
+   "reached": "2026-12-03T15:36",
    "points": 25,
-   "rank": 8,
-   "prev": 7
+   "rank": 7,
+   "prev": 6
   },
   {
    "username": "shani_vac",
@@ -95,6 +91,19 @@
    "photos": 0,
    "streaks": 0,
    "run": 0,
+   "reached": "2026-12-04T13:19",
+   "points": 25,
+   "rank": 8,
+   "prev": 7
+  },
+  {
+   "username": "khai_zarr",
+   "comments": 1,
+   "tags": 1,
+   "photos": 0,
+   "streaks": 0,
+   "run": 0,
+   "reached": "2026-12-09T10:37",
    "points": 25,
    "rank": 9,
    "prev": 8
@@ -108,6 +117,7 @@
    "photos": 0,
    "streaks": 0,
    "run": 2,
+   "reached": "2026-12-11T11:21",
    "points": 30,
    "rank": 1,
    "prev": 2
@@ -119,6 +129,7 @@
    "photos": 0,
    "streaks": 1,
    "run": 3,
+   "reached": "2026-12-10T14:57",
    "points": 30,
    "rank": 2,
    "prev": 1
@@ -130,6 +141,7 @@
    "photos": 0,
    "streaks": 0,
    "run": 1,
+   "reached": "2026-12-10T11:36",
    "points": 10,
    "rank": 3,
    "prev": 3
@@ -141,6 +153,7 @@
    "photos": 0,
    "streaks": 0,
    "run": 2,
+   "reached": "2026-12-10T11:49",
    "points": 10,
    "rank": 4,
    "prev": 4
@@ -154,10 +167,11 @@
    "photos": 0,
    "streaks": 0,
    "run": 2,
+   "reached": "2026-12-11T11:21",
    "points": 10,
    "rank": 1
   }
  ],
- "updated": "2026-12-11T11:25",
+ "updated": "2026-12-11T14:20",
  "week_start": "2026-12-10"
 }
