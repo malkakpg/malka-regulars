@@ -45,6 +45,17 @@
    "prev": 4
   },
   {
+   "username": "blackamba7",
+   "comments": 3,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 2,
+   "points": 30,
+   "rank": 5,
+   "prev": 9
+  },
+  {
    "username": "cigalef",
    "comments": 1,
    "tags": 1,
@@ -52,7 +63,7 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 5,
+   "rank": 6,
    "prev": 5
   },
   {
@@ -63,7 +74,7 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 6,
+   "rank": 7,
    "prev": 6
   },
   {
@@ -74,7 +85,7 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 7,
+   "rank": 8,
    "prev": 7
   },
   {
@@ -85,22 +96,22 @@
    "streaks": 0,
    "run": 0,
    "points": 25,
-   "rank": 8,
-   "prev": 8
-  },
-  {
-   "username": "blackamba7",
-   "comments": 2,
-   "tags": 0,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 20,
    "rank": 9,
-   "prev": 9
+   "prev": 8
   }
  ],
  "week": [
+  {
+   "username": "blackamba7",
+   "comments": 3,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 2,
+   "points": 30,
+   "rank": 1,
+   "prev": 2
+  },
   {
    "username": "janpen_kha",
    "comments": 1,
@@ -109,19 +120,8 @@
    "streaks": 1,
    "run": 3,
    "points": 30,
-   "rank": 1,
-   "prev": 1
-  },
-  {
-   "username": "blackamba7",
-   "comments": 2,
-   "tags": 0,
-   "photos": 0,
-   "streaks": 0,
-   "run": 1,
-   "points": 20,
    "rank": 2,
-   "prev": 2
+   "prev": 1
   },
   {
    "username": "authentic_media_productions",
@@ -146,7 +146,18 @@
    "prev": 4
   }
  ],
- "today": [],
- "updated": "2026-12-11T00:00",
+ "today": [
+  {
+   "username": "blackamba7",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 2,
+   "points": 10,
+   "rank": 1
+  }
+ ],
+ "updated": "2026-12-11T11:25",
  "week_start": "2026-12-10"
 }
