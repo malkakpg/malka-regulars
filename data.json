@@ -107,6 +107,18 @@
    "points": 25,
    "rank": 9,
    "prev": 8
+  },
+  {
+   "username": "ba.luly",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "reached": "2026-12-11T15:48",
+   "points": 10,
+   "rank": 10,
+   "prev": 0
   }
  ],
  "week": [
@@ -157,6 +169,18 @@
    "points": 10,
    "rank": 4,
    "prev": 4
+  },
+  {
+   "username": "ba.luly",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "reached": "2026-12-11T15:48",
+   "points": 10,
+   "rank": 5,
+   "prev": 0
   }
  ],
  "today": [
@@ -170,8 +194,19 @@
    "reached": "2026-12-11T11:21",
    "points": 10,
    "rank": 1
+  },
+  {
+   "username": "ba.luly",
+   "comments": 1,
+   "tags": 0,
+   "photos": 0,
+   "streaks": 0,
+   "run": 1,
+   "reached": "2026-12-11T15:48",
+   "points": 10,
+   "rank": 2
   }
  ],
- "updated": "2026-12-11T14:20",
+ "updated": "2026-12-11T15:50",
  "week_start": "2026-12-10"
 }
